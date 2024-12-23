@@ -5,7 +5,7 @@
       <p style="margin: 5px 0;">Your trusted guide to nursing exam success.</p>
     </div>
     <div style="margin-bottom: 15px;">
-      <a href="mailto:ayomide@fna.org.ng" style="color: #4CAF50; text-decoration: none; font-size: 1.1em;">Contact Us</a>
+      <a href="https://github.com/tomel-leo/PassRNExamTips" style="color: #4CAF50; text-decoration: none; font-size: 1.1em;">proceed to content</a>
       <span style="margin: 0 10px;">|</span>
       <a href="https://github.com/tomel-leo/PassRNExamTips" style="color: #4CAF50; text-decoration: none; font-size: 1.1em;" target="_blank">GitHub</a>
       <span style="margin: 0 10px;">|</span>
